@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- apply saved / system theme before first paint (prevents a light flash in dark mode) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t !== 'light' && t !== 'dark') t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!--
+    SITE URL: every absolute URL below uses https://www.example.com
+    → before launch, find & replace it with the real domain (also in robots.txt and sitemap.xml).
+  -->
+
+  <!-- ===== Primary SEO ===== -->
+  <title>Jagruti Thakare — Front-End Web Designer &amp; UI Developer, Pune</title>
+  <meta name="description" content="Jagruti Thakare — Senior Front-End Web Designer in Pune with 10+ years building responsive, mobile-first websites in React.js, HTML5, CSS3 and Bootstrap.">
+  <meta name="author" content="Jagruti Thakare">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <link rel="canonical" href="https://www.example.com/">
+  <link rel="alternate" hreflang="en-IN" href="https://www.example.com/">
+  <link rel="alternate" hreflang="x-default" href="https://www.example.com/">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- ===== Local / geo ===== -->
+  <meta name="geo.region" content="IN-MH">
+  <meta name="geo.placename" content="Chinchwad, Pune">
+
+  <!-- ===== Open Graph (Facebook, LinkedIn, WhatsApp, Slack…) ===== -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Jagruti Thakare — Portfolio">
+  <meta property="og:title" content="Jagruti Thakare — Senior Front-End Web Designer &amp; UI Developer">
+  <meta property="og:description" content="10+ years turning Figma and PSD designs into fast, responsive, mobile-first websites with React.js, HTML5, CSS3 and Bootstrap.">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:image" content="https://www.example.com/assets/img/og-image.png">
+  <meta property="og:image:secure_url" content="https://www.example.com/assets/img/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jagruti Thakare — Senior Front-End Web Designer &amp; UI Developer, 10+ years, Pune, India">
+  <meta property="profile:first_name" content="Jagruti">
+  <meta property="profile:last_name" content="Thakare">
+
+  <!-- ===== Twitter / X ===== -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jagruti Thakare — Senior Front-End Web Designer">
+  <meta name="twitter:description" content="Front-end web designer &amp; UI developer in Pune. React.js, responsive and mobile-first web design.">
+  <meta name="twitter:image" content="https://www.example.com/assets/img/og-image.png">
+  <meta name="twitter:image:alt" content="Jagruti Thakare — Senior Front-End Web Designer &amp; UI Developer">
+
+  <!-- ===== Icons & app ===== -->
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-title" content="Jagruti Thakare">
+
+  <!-- ===== Performance ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- ===== Structured data (schema.org) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.example.com/#website",
+        "url": "https://www.example.com/",
+        "name": "Jagruti Thakare — Portfolio",
+        "inLanguage": "en-IN",
+        "publisher": { "@id": "https://www.example.com/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://www.example.com/#profile",
+        "url": "https://www.example.com/",
+        "name": "Jagruti Thakare — Senior Front-End Web Designer & UI Developer in Pune",
+        "isPartOf": { "@id": "https://www.example.com/#website" },
+        "about": { "@id": "https://www.example.com/#person" },
+        "mainEntity": { "@id": "https://www.example.com/#person" },
+        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://www.example.com/assets/img/og-image.png", "width": 1200, "height": 630 },
+        "inLanguage": "en-IN",
+        "dateModified": "2026-12-09"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.example.com/#person",
+        "name": "Jagruti Thakare",
+        "givenName": "Jagruti",
+        "familyName": "Thakare",
+        "jobTitle": "Senior Front-End Web Designer",
+        "description": "Front-end web designer and UI developer with 10+ years of experience building responsive, mobile-first websites with React.js, HTML5, CSS3, JavaScript and Bootstrap.",
+        "url": "https://www.example.com/",
+        "image": "https://www.example.com/assets/img/og-image.png",
+        "email": "mailto:jagruti.thakare@gmail.com",
+        "telephone": "+91-9822931031",
+        "address": { "@type": "PostalAddress", "addressLocality": "Chinchwad, Pune", "addressRegion": "Maharashtra", "addressCountry": "IN" },
+        "worksFor": { "@type": "Organization", "name": "Ramee Systems", "url": "https://rameesystems.com/" },
+        "hasOccupation": {
+          "@type": "Occupation",
+          "name": "Front-End Web Designer",
+          "occupationLocation": { "@type": "City", "name": "Pune" },
+          "skills": "React.js, HTML5, CSS3, JavaScript, jQuery, Bootstrap 5, Figma, Adobe Photoshop, Adobe Illustrator, responsive web design, mobile-first development, cross-browser testing"
+        },
+        "alumniOf": [
+          { "@type": "EducationalOrganization", "name": "Vasai Vikasini College of Visual Arts" },
+          { "@type": "EducationalOrganization", "name": "Navkala Education Society" }
+        ],
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Complete Web & Mobile Designer: UI/UX, Figma",
+          "credentialCategory": "certificate",
+          "recognizedBy": { "@type": "Organization", "name": "Udemy" },
+          "dateCreated": "2025-01"
+        },
+        "knowsAbout": ["Front-End Web Development", "UI/UX Design", "React.js", "Responsive Web Design", "Mobile-First Development", "HTML5", "CSS3", "JavaScript", "jQuery", "Bootstrap", "Figma", "Adobe Photoshop", "Adobe Illustrator", "Cross-Browser Testing", "E-Commerce Website Design", "Design Systems"],
+        "knowsLanguage": ["Marathi", "Hindi", "English"],
+        "sameAs": ["https://www.linkedin.com/in/jagruti"]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://www.example.com/#work",
+        "name": "Selected work",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "CreativeWork", "name": "Parinay Matrimonial App Design", "genre": "Admin web app", "creator": { "@id": "https://www.example.com/#person" }, "url": "https://www.figma.com/design/oNQ79VKYId2qHNsiavAT4V/Parinay-Matrimonial-App-Design" } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "Parinay Candidate App", "genre": "Mobile app", "creator": { "@id": "https://www.example.com/#person" }, "url": "https://www.figma.com/design/rJ42narlGCbjiraUrxBunn/Parinay-Candidate-App" } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "CreativeWork", "name": "Ebusso", "genre": "ERP web app", "creator": { "@id": "https://www.example.com/#person" }, "url": "https://www.figma.com/design/kqDVw6QiZQyw5GX9b5zMMB/Ebusso" } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "CreativeWork", "name": "Ebusso Pitch Deck", "genre": "Presentation", "creator": { "@id": "https://www.example.com/#person" }, "url": "https://www.figma.com/design/AEgKwQo6fBLRND2g0Qmlvj/Ebusso-Pitch-Deck-Presentation" } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "CreativeWork", "name": "Asset Management", "genre": "Product design", "creator": { "@id": "https://www.example.com/#person" }, "url": "https://www.figma.com/design/1yb1kU260Ru1YsZrND5nJc/Asset-Management" } },
+          { "@type": "ListItem", "position": 6, "item": { "@type": "CreativeWork", "name": "NBC Design", "genre": "Supplier portal", "creator": { "@id": "https://www.example.com/#person" }, "url": "https://www.figma.com/design/7EAv04VZP4sj8Qcg1TOY00/NBC-Design" } },
+          { "@type": "ListItem", "position": 7, "item": { "@type": "CreativeWork", "name": "Everest Cash & Carry", "genre": "E-commerce website", "creator": { "@id": "https://www.example.com/#person" }, "url": "https://www.figma.com/design/IwmDSwWrPXQJHd9GAzgZUl/Everest-Cash-and-carry" } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <p class="site-nav__label" aria-hidden="true">Menu</p>
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="site-nav__foot">
+          <a href="mailto:jagruti.thakare@gmail.com">jagruti.thakare@gmail.com <span aria-hidden="true">↗</span></a>
+          <span>Chinchwad, Pune, India</span>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Toggle dark mode">
+          <!-- faint icons on the track -->
+          <svg class="theme-toggle__mark theme-toggle__mark--sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="theme-toggle__mark theme-toggle__mark--moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <!-- sliding knob -->
+          <span class="theme-toggle__knob" aria-hidden="true">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+        <a class="btn btn--dark" href="assets/docs/jagruti-thakare-resume.pdf" download>
+          <span class="btn__long">Download résumé</span><span class="btn__short">Résumé</span> <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== Hero ===================== -->
+    <section class="hero pattern-dots pattern-dots--tr" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 class="hero__name" id="hero-title">Jagruti<br>Thakare</h1>
+        <div class="hero__foot">
+          <p class="hero__headline">Senior Front-End Web Designer &amp; UI Developer — React.js, responsive web design and mobile-first development.</p>
+          <p class="hero__meta">10+ years<span class="sep"> · </span><br>Chinchwad, Pune, India</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Summary ===================== -->
+    <section class="section summary" id="summary" aria-labelledby="summary-label">
+      <div class="container">
+        <h2 class="section-label" id="summary-label">Summary</h2>
+        <p class="summary__statement">Creative, results-focused front-end designer turning design concepts into fast, responsive web interfaces.</p>
+        <div class="summary__grid">
+          <ul class="stats">
+            <li><strong>10+</strong><span>Years designing for the web</span></li>
+            <li><strong>4</strong><span>Companies &amp; freelance practice</span></li>
+            <li><strong>7</strong><span>Figma design projects</span></li>
+            <li><strong>4</strong><span>Websites live in production</span></li>
+          </ul>
+          <p class="summary__text">I work in React.js, HTML5, CSS3, JavaScript and Bootstrap — converting PSD and Figma designs into mobile-first websites, tested across Android, iOS and every major browser. I care about usability, design consistency and working closely with clients.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== My work (bento) ===================== -->
+    <section class="section work" id="work" aria-labelledby="work-label">
+      <div class="container">
+        <h2 class="section-label" id="work-label">My work</h2>
+        <ul class="bento">
+          <li class="bento__item bento__item--a">
+            <a class="card card--black pattern-dots pattern-dots--tr pattern-dots--light" href="https://www.figma.com/design/oNQ79VKYId2qHNsiavAT4V/Parinay-Matrimonial-App-Design?node-id=0-1&amp;p=f&amp;t=F46lqmj9cOqu1ZWv-0" target="_blank" rel="noopener">
+              <span class="card__top"><span class="card__meta">01 — Admin web app</span><span class="card__link">Figma <span aria-hidden="true">↗</span></span></span>
+              <h3 class="card__title card__title--big">Parinay Matrimonial App Design</h3>
+            </a>
+          </li>
+          <li class="bento__item bento__item--b">
+            <a class="card card--grey pattern-plus" href="https://www.figma.com/design/rJ42narlGCbjiraUrxBunn/Parinay-Candidate-App?node-id=0-1&amp;p=f&amp;t=Zs87vIdUzW4hGyMh-0" target="_blank" rel="noopener">
+              <span class="card__top"><span class="card__meta">02 — Mobile app</span><span class="card__link">Figma <span aria-hidden="true">↗</span></span></span>
+              <h3 class="card__title">Parinay Candidate App</h3>
+            </a>
+          </li>
+          <li class="bento__item bento__item--c">
+            <a class="card card--outline" href="https://www.figma.com/design/kqDVw6QiZQyw5GX9b5zMMB/Ebusso?node-id=0-1&amp;p=f&amp;t=wBCjPUKDVPi1eu8r-0" target="_blank" rel="noopener">
+              <span class="card__top"><span class="card__meta">03 — ERP web app</span><span class="card__link">Figma <span aria-hidden="true">↗</span></span></span>
+              <h3 class="card__title">Ebusso</h3>
+            </a>
+          </li>
+          <li class="bento__item bento__item--d">
+            <a class="card card--grey" href="https://www.figma.com/design/AEgKwQo6fBLRND2g0Qmlvj/Ebusso-Pitch-Deck-Presentation?node-id=0-1&amp;p=f&amp;t=59DSUBQIwAli1SLE-0" target="_blank" rel="noopener">
+              <span class="card__top"><span class="card__meta">04 — Presentation</span><span class="card__link">Figma <span aria-hidden="true">↗</span></span></span>
+              <h3 class="card__title">Ebusso Pitch Deck</h3>
+            </a>
+          </li>
+          <li class="bento__item bento__item--e">
+            <a class="card card--outline pattern-dots pattern-dots--br" href="https://www.figma.com/design/1yb1kU260Ru1YsZrND5nJc/Asset-Management?node-id=0-1&amp;p=f&amp;t=u1Yf0SdmlgerVbb6-0" target="_blank" rel="noopener">
+              <span class="card__top"><span class="card__meta">05 — Product design</span><span class="card__link">Figma <span aria-hidden="true">↗</span></span></span>
+              <h3 class="card__title">Asset Management</h3>
+            </a>
+          </li>
+          <li class="bento__item bento__item--f">
+            <a class="card card--grey pattern-dots pattern-dots--br" href="https://www.figma.com/design/7EAv04VZP4sj8Qcg1TOY00/NBC-Design?node-id=0-1&amp;p=f&amp;t=mmIQuwbXi8s1BNTE-0" target="_blank" rel="noopener">
+              <span class="card__top"><span class="card__meta">06 — Supplier portal</span><span class="card__link">Figma <span aria-hidden="true">↗</span></span></span>
+              <h3 class="card__title">NBC Design</h3>
+            </a>
+          </li>
+          <li class="bento__item bento__item--g">
+            <a class="card card--black pattern-dots pattern-dots--br pattern-dots--light" href="https://www.figma.com/design/IwmDSwWrPXQJHd9GAzgZUl/Everest-Cash-and-carry?node-id=0-1&amp;p=f&amp;t=giySrhz8UQLMwNMj-0" target="_blank" rel="noopener">
+              <span class="card__top"><span class="card__meta">07 — E-commerce website</span><span class="card__link">Figma <span aria-hidden="true">↗</span></span></span>
+              <h3 class="card__title">Everest Cash &amp; Carry</h3>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== Live websites (marquee) ===================== -->
+    <section class="live" aria-labelledby="live-label">
+      <h2 class="visually-hidden" id="live-label">Live websites</h2>
+      <div class="marquee marquee--dark">
+        <ul class="marquee__track">
+          <li><a href="https://www.peoplehrm.in/" target="_blank" rel="noopener">peoplehrm.in <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://rameesystems.com/" target="_blank" rel="noopener">rameesystems.com <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.rameedevelopers.com/index.html" target="_blank" rel="noopener">rameedevelopers.com <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://ebusso.com/" target="_blank" rel="noopener">ebusso.com <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+      <div class="marquee marquee--light marquee--reverse" aria-hidden="true">
+        <ul class="marquee__track">
+          <li><a href="https://rameesystems.com/" target="_blank" rel="noopener" tabindex="-1">rameesystems.com ↗</a></li>
+          <li><a href="https://www.rameedevelopers.com/index.html" target="_blank" rel="noopener" tabindex="-1">rameedevelopers.com ↗</a></li>
+          <li><a href="https://ebusso.com/" target="_blank" rel="noopener" tabindex="-1">ebusso.com ↗</a></li>
+          <li><a href="https://www.peoplehrm.in/" target="_blank" rel="noopener" tabindex="-1">peoplehrm.in ↗</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== Experience ===================== -->
+    <section class="section experience" id="experience" aria-labelledby="experience-label">
+      <div class="container">
+        <h2 class="section-label" id="experience-label">Experience</h2>
+
+        <article class="job">
+          <h3 class="job__company">Ramee Systems</h3>
+          <div class="job__grid">
+            <p class="job__when"><span>Full-time</span><span>2024 — Present</span></p>
+            <dl class="job__facts">
+              <div><dt>Position</dt><dd>Executive – Web Designer</dd></div>
+              <div><dt>Location</dt><dd>Pune, India</dd></div>
+              <div><dt>Website</dt><dd><a class="u-link" href="https://rameesystems.com/" target="_blank" rel="noopener">rameesystems.com <span aria-hidden="true">↗</span></a></dd></div>
+            </dl>
+            <div class="job__desc">
+              <p>I develop modern, responsive websites and web interfaces with React.js, HTML5, CSS3, JavaScript and Bootstrap — converting Figma designs into functional front-end with strong visual accuracy.</p>
+              <p>I build reusable UI components, client demo pages and prototypes, and design e-commerce websites and product catalogue platforms.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="job">
+          <h3 class="job__company">V Consultants &amp; Financial Services</h3>
+          <div class="job__grid">
+            <p class="job__when"><span>Freelance</span><span>2019 — Present</span></p>
+            <dl class="job__facts">
+              <div><dt>Position</dt><dd>Freelance Web Designer</dd></div>
+              <div><dt>Engagement</dt><dd>Direct clients</dd></div>
+            </dl>
+            <div class="job__desc">
+              <p>I design and develop customised websites aligned with each client’s branding and business goals, converting PSD and design concepts into responsive HTML, CSS and Bootstrap.</p>
+              <p>I work directly with clients on requirements and revisions, and maintain and enhance live websites after launch.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="job">
+          <h3 class="job__company">MAK Media &amp; Creations</h3>
+          <div class="job__grid">
+            <p class="job__when"><span>Full-time</span><span>2015 — 2019</span></p>
+            <dl class="job__facts">
+              <div><dt>Position</dt><dd>Web Designer</dd></div>
+              <div><dt>Location</dt><dd>Pune, India</dd></div>
+            </dl>
+            <div class="job__desc">
+              <p>Converted PSD designs into pixel-accurate HTML, CSS and Bootstrap layouts, created mobile-responsive websites for Android and iOS, and designed responsive email templates.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="job">
+          <h3 class="job__company">Trium Info-Solutions</h3>
+          <div class="job__grid">
+            <p class="job__when"><span>Full-time</span><span>2011 — 2014</span></p>
+            <dl class="job__facts">
+              <div><dt>Position</dt><dd>Web Designer</dd></div>
+              <div><dt>Location</dt><dd>Mumbai, India</dd></div>
+            </dl>
+            <div class="job__desc">
+              <p>Developed business websites by converting design files into HTML and Bootstrap layouts, optimised for desktop, tablet, Android and iOS, and prepared demos for client approvals.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== Core competencies ===================== -->
+    <section class="section competencies" id="competencies" aria-labelledby="competencies-label">
+      <div class="container">
+        <h2 class="section-label" id="competencies-label">Core competencies</h2>
+      </div>
+      <!-- main.js turns this list into vertically scrolling columns; without JS it shows as a tile grid -->
+      <div class="comp-band">
+        <ol class="comp-list">
+          <li>Front-End Web Development</li>
+          <li>UI/UX Design &amp; Implementation</li>
+          <li class="is-hi">React.js Development</li>
+          <li class="is-hi">Responsive Web Design</li>
+          <li>Mobile-First Development</li>
+          <li>Android &amp; iOS Compatibility</li>
+          <li>HTML5 / XHTML</li>
+          <li>CSS3 &amp; Bootstrap</li>
+          <li>JavaScript &amp; jQuery</li>
+          <li class="is-hi">PSD / Figma to HTML</li>
+          <li>Performance Optimisation</li>
+          <li>Cross-Browser Testing</li>
+          <li>Landing Pages</li>
+          <li>E-Commerce Design</li>
+          <li>UI Customisation</li>
+          <li>Requirement Analysis</li>
+          <li>Debugging &amp; Testing</li>
+          <li class="is-hi">Design Systems &amp; Component-Based UI</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== Technical skills ===================== -->
+    <section class="section skills" id="skills" aria-labelledby="skills-label">
+      <div class="container">
+        <h2 class="section-label" id="skills-label">Technical skills</h2>
+        <!-- note: --icon paths are relative to assets/css/styles.css (where the var is used), hence ../icons/ -->
+        <ul class="skill-grid">
+          <li class="skill skill--black skill--react" style="--icon:url('../icons/react.svg')"><span class="skill__cat">Front-end</span><h3 class="skill__name">React.js</h3></li>
+          <li class="skill skill--grey skill--wide" style="--icon:url('../icons/figma.svg')"><span class="skill__cat">Design</span><h3 class="skill__name">Figma</h3></li>
+          <li class="skill skill--outline" style="--icon:url('../icons/html5.svg')"><span class="skill__cat">Front-end</span><h3 class="skill__name">HTML5 / XHTML</h3></li>
+          <li class="skill skill--outline" style="--icon:url('../icons/css3.svg')"><span class="skill__cat">Front-end</span><h3 class="skill__name">CSS3</h3></li>
+          <li class="skill skill--outline" style="--icon:url('../icons/javascript.svg')"><span class="skill__cat">Front-end</span><h3 class="skill__name">JavaScript</h3></li>
+          <li class="skill skill--grey" style="--icon:url('../icons/jquery.svg')"><span class="skill__cat">Front-end</span><h3 class="skill__name">jQuery</h3></li>
+          <li class="skill skill--outline skill--wide" style="--icon:url('../icons/bootstrap.svg')"><span class="skill__cat">Front-end</span><h3 class="skill__name">Bootstrap 5</h3></li>
+          <li class="skill skill--outline" style="--icon:url('../icons/photoshop.svg')"><span class="skill__cat">Design</span><h3 class="skill__name">Photoshop</h3></li>
+          <li class="skill skill--grey" style="--icon:url('../icons/illustrator.svg')"><span class="skill__cat">Design</span><h3 class="skill__name">Illustrator</h3></li>
+          <li class="skill skill--outline" style="--icon:url('../icons/dreamweaver.svg')"><span class="skill__cat">Design</span><h3 class="skill__name">Dreamweaver</h3></li>
+          <li class="skill skill--grey skill--wide" style="--icon:url('../icons/smartphone.svg')"><span class="skill__cat">Web &amp; mobile</span><h3 class="skill__name">Mobile-first design</h3></li>
+          <li class="skill skill--black skill--stat"><span class="skill__cat">Toolkit</span><p class="skill__stat"><strong>16</strong> tools I work with daily</p></li>
+          <li class="skill skill--grey" style="--icon:url('../icons/android.svg')"><span class="skill__cat">Web &amp; mobile</span><h3 class="skill__name">Android</h3></li>
+          <li class="skill skill--outline" style="--icon:url('../icons/safari.svg')"><span class="skill__cat">Web &amp; mobile</span><h3 class="skill__name">iOS Safari</h3></li>
+          <li class="skill skill--black skill--wide" style="--icon:url('../icons/monitor-smartphone.svg')"><span class="skill__cat">Web &amp; mobile</span><h3 class="skill__name">Cross-device testing</h3></li>
+          <li class="skill skill--outline" style="--icon:url('../icons/gauge.svg')"><span class="skill__cat">Web &amp; mobile</span><h3 class="skill__name">Performance</h3></li>
+          <li class="skill skill--grey" style="--icon:url('../icons/angularjs.svg')"><span class="skill__cat">Web &amp; mobile</span><h3 class="skill__name">AMP / AngularJS</h3></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer / Contact ===================== -->
+  <footer class="site-footer pattern-dots pattern-dots--tr pattern-dots--light" id="contact" aria-labelledby="contact-label">
+    <div class="container">
+      <h2 class="section-label section-label--light" id="contact-label">Contact</h2>
+      <p class="footer__headline">Let’s talk</p>
+      <div class="footer__row">
+        <a class="footer__email" href="mailto:jagruti.thakare@gmail.com">jagruti.thakare@gmail.com <span aria-hidden="true">↗</span></a>
+        <address class="footer__info">
+          <a href="tel:+919822931031">+91-9822931031</a><br>
+          <a href="https://www.linkedin.com/in/jagruti" target="_blank" rel="noopener">linkedin.com/in/jagruti</a><br>
+          Chinchwad, Pune, India
+        </address>
+      </div>
+      <p class="footer__copy">© <span data-year>2026</span> Jagruti Thakare</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

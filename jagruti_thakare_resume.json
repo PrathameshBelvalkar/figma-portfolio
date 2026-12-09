@@ -1,0 +1,151 @@
+{
+  "source": "jagruti_thakre_sep_2026.pdf",
+  "personal": {
+    "name": "Jagruti Thakare",
+    "headline": "Senior Front-End Web Designer | UI Developer | React.js | Responsive Web Design | Mobile-First Development",
+    "phone": "+91-9822931031",
+    "location": "Chinchwad, Pune, India",
+    "email": "jagruti.thakare@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/jagruti"
+  },
+  "summary": "Creative and results-focused Senior Front-End Web Designer with 10+ years of experience delivering responsive websites, UI solutions, and client-focused digital experiences. Skilled in transforming design concepts into high-performance web interfaces using React.js, HTML5, CSS3, JavaScript, Bootstrap, and modern UI practices. Experienced in mobile-first development, Android and iOS responsive compatibility, PSD/Figma-to-code conversion, website optimization, and cross-browser testing. Proven ability to improve usability, maintain design consistency, and collaborate with clients to deliver visually engaging and functional digital solutions.",
+  "experience": [
+    {
+      "title": "Executive – Web Designer",
+      "company": "Ramee Systems",
+      "location": "Pune",
+      "start": "Nov 2024",
+      "end": "Present",
+      "highlights": [
+        "Develop modern, responsive websites and web interfaces using React.js, HTML5, CSS3, JavaScript, and Bootstrap.",
+        "Convert UI/UX concepts, Figma designs, and layouts into functional front-end solutions with strong visual accuracy.",
+        "Build mobile-first interfaces optimized for desktop, Android devices, and iOS platforms.",
+        "Create reusable UI components and maintain consistent design standards across applications.",
+        "Develop client demo pages and prototypes to support faster approval cycles.",
+        "Implement approved designs into production websites while maintaining usability and performance standards.",
+        "Customize website layouts, features, and components based on client requirements and feedback.",
+        "Perform responsive testing across multiple screen sizes and browsers to improve compatibility by approximately 95%+ [est.].",
+        "Design e-commerce websites and product catalogue platforms with improved user navigation and accessibility."
+      ]
+    },
+    {
+      "title": "Freelance Web Designer",
+      "company": "V Consultants & Financial Services",
+      "location": null,
+      "start": "May 2019",
+      "end": "Present",
+      "highlights": [
+        "Design and develop customized websites aligned with client branding and business objectives.",
+        "Convert PSD and design concepts into responsive HTML, CSS, and Bootstrap-based websites.",
+        "Create mobile-friendly websites compatible with Android and iOS devices.",
+        "Deliver optimized user interfaces focused on usability, accessibility, and responsive performance.",
+        "Communicate directly with clients to gather requirements, provide solutions, and manage revisions.",
+        "Develop website prototypes and demo pages to support client approvals.",
+        "Debug UI issues and improve website functionality across browsers and devices.",
+        "Maintain and enhance live websites after deployment."
+      ]
+    },
+    {
+      "title": "Web Designer",
+      "company": "MAK Media & Creations Pvt. Ltd.",
+      "location": "Pune",
+      "start": "Oct 2015",
+      "end": "Nov 2019",
+      "highlights": [
+        "Developed responsive websites by converting PSD designs into HTML, CSS, and Bootstrap layouts.",
+        "Delivered pixel-accurate UI implementations while maintaining design consistency and usability.",
+        "Created mobile-responsive websites supporting Android and iOS browsing environments.",
+        "Improved website compatibility through browser testing, debugging, and UI optimization.",
+        "Collaborated with clients and internal teams to understand design requirements and deliver effective solutions.",
+        "Created demo websites and implemented approved designs for business clients.",
+        "Designed responsive email templates and customized web layouts."
+      ]
+    },
+    {
+      "title": "Web Designer",
+      "company": "Trium Info-Solutions Pvt. Ltd.",
+      "location": "Mumbai",
+      "start": "Nov 2011",
+      "end": "Dec 2014",
+      "highlights": [
+        "Developed business websites by converting design files into functional HTML and Bootstrap layouts.",
+        "Created responsive web pages optimized for desktop, tablet, Android, and iOS devices.",
+        "Implemented user interface enhancements based on client requirements.",
+        "Tested website layouts across browsers to improve visual consistency and functionality.",
+        "Prepared website demos and supported client approval processes.",
+        "Customized website designs according to business needs and branding guidelines."
+      ]
+    }
+  ],
+  "projects": {
+    "figma": [
+      { "name": "Parinay Candidate App", "url": "https://www.figma.com/design/rJ42narlGCbjiraUrxBunn/Parinay-Candidate-App?node-id=0-1&p=f&t=Zs87vIdUzW4hGyMh-0" },
+      { "name": "Parinay Matrimonial App Design", "url": "https://www.figma.com/design/oNQ79VKYId2qHNsiavAT4V/Parinay-Matrimonial-App-Design?node-id=0-1&p=f&t=F46lqmj9cOqu1ZWv-0" },
+      { "name": "Ebusso", "url": "https://www.figma.com/design/kqDVw6QiZQyw5GX9b5zMMB/Ebusso?node-id=0-1&p=f&t=wBCjPUKDVPi1eu8r-0" },
+      { "name": "Ebusso Pitch Deck Presentation", "url": "https://www.figma.com/design/AEgKwQo6fBLRND2g0Qmlvj/Ebusso-Pitch-Deck-Presentation?node-id=0-1&p=f&t=59DSUBQIwAli1SLE-0" },
+      { "name": "Asset Management", "url": "https://www.figma.com/design/1yb1kU260Ru1YsZrND5nJc/Asset-Management?node-id=0-1&p=f&t=u1Yf0SdmlgerVbb6-0" },
+      { "name": "NBC", "url": "https://www.figma.com/design/7EAv04VZP4sj8Qcg1TOY00/NBC-Design?node-id=0-1&p=f&t=mmIQuwbXi8s1BNTE-0" },
+      { "name": "Everest Cash and Carry Website Design", "url": "https://www.figma.com/design/IwmDSwWrPXQJHd9GAzgZUl/Everest-Cash-and-carry?node-id=0-1&p=f&t=giySrhz8UQLMwNMj-0" }
+    ],
+    "websites": [
+      "https://www.peoplehrm.in/",
+      "https://rameesystems.com/",
+      "https://www.rameedevelopers.com/index.html",
+      "https://ebusso.com/"
+    ]
+  },
+  "education": [
+    { "qualification": "ATD – Art Teacher Diploma", "institution": "Vasai Vikasini College of Visual Arts", "location": "Mumbai, Maharashtra", "date": null },
+    { "qualification": "Teachers in Handicraft & Work Experience", "institution": "Navkala Education Society", "location": "Mumbai, Maharashtra", "date": null },
+    { "qualification": "HSC", "institution": "Divisional Board Mumbai", "location": "Mumbai, Maharashtra", "date": "Jan 2002" },
+    { "qualification": "SSC", "institution": "Divisional Board Mumbai", "location": "Mumbai, Maharashtra", "date": "Jan 2000" }
+  ],
+  "certifications": [
+    { "name": "Complete Web & Mobile Designer: UI/UX, Figma", "issuer": "Udemy", "date": "Jan 2025" }
+  ],
+  "coreCompetencies": [
+    "Front-End Web Development",
+    "UI/UX Design & Implementation",
+    "React.js Development",
+    "Responsive Web Design",
+    "Mobile-First Development",
+    "Android & iOS Device Compatibility",
+    "HTML5 / XHTML",
+    "CSS3 & Bootstrap Framework",
+    "JavaScript & jQuery",
+    "PSD/Figma to HTML Conversion",
+    "Website Performance Optimization",
+    "Cross-Browser Compatibility Testing",
+    "Landing Page Development",
+    "E-Commerce Website Design",
+    "UI Customization",
+    "Client Requirement Analysis",
+    "Website Debugging & Testing",
+    "Design Systems & Component-Based UI"
+  ],
+  "technicalSkills": {
+    "frontEnd": ["HTML5 / XHTML", "CSS3", "JavaScript", "React.js", "jQuery", "Bootstrap 5", "Responsive Web Frameworks"],
+    "designTools": ["Figma", "Adobe Photoshop", "Adobe Illustrator", "Dreamweaver"],
+    "webAndMobile": ["Mobile-First Responsive Design", "Android Browser Compatibility", "iOS Safari Compatibility", "Cross-Device Testing", "UI Performance Optimization", "Website Debugging", "AMP Basics", "AngularJS Basics"]
+  },
+  "softSkills": [
+    "Creative Problem Solving",
+    "Client Communication",
+    "Team Collaboration",
+    "Time Management",
+    "Adaptability",
+    "Attention to Detail",
+    "Requirement Analysis",
+    "Continuous Learning"
+  ],
+  "languages": [
+    { "language": "Marathi", "proficiency": "Native" },
+    { "language": "Hindi", "proficiency": "Fluent" },
+    { "language": "English", "proficiency": "Fluent" }
+  ],
+  "achievements": [
+    "Successfully delivered 50+ website projects across freelance and professional assignments [est. – verify before use].",
+    "Improved responsive compatibility and user experience through mobile-first design practices [est.].",
+    "Delivered client-ready website prototypes and UI implementations with strong design accuracy."
+  ]
+}

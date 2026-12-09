@@ -1,0 +1,32 @@
+# Jagruti Thakare — Portfolio
+
+> Senior Front-End Web Designer & UI Developer in Chinchwad, Pune, India, with 10+ years of experience building responsive, mobile-first websites with React.js, HTML5, CSS3, JavaScript and Bootstrap, and turning Figma/PSD designs into production front-end.
+
+## Contact
+- Email: jagruti.thakare@gmail.com
+- LinkedIn: https://www.linkedin.com/in/jagruti
+- Résumé (PDF): /assets/docs/jagruti-thakare-resume.pdf
+
+## Experience
+- Ramee Systems, Pune — Executive – Web Designer (2024 – present)
+- V Consultants & Financial Services — Freelance Web Designer (2019 – present)
+- MAK Media & Creations, Pune — Web Designer (2015 – 2019)
+- Trium Info-Solutions, Mumbai — Web Designer (2011 – 2014)
+
+## Selected work (Figma)
+- Parinay Matrimonial App Design — admin web app
+- Parinay Candidate App — mobile app
+- Ebusso — ERP web app
+- Ebusso Pitch Deck — presentation
+- Asset Management — product design
+- NBC Design — supplier portal
+- Everest Cash & Carry — e-commerce website
+
+## Live websites
+- https://www.peoplehrm.in/
+- https://rameesystems.com/
+- https://www.rameedevelopers.com/
+- https://ebusso.com/
+
+## Skills
+React.js, HTML5/XHTML, CSS3, JavaScript, jQuery, Bootstrap 5, Figma, Adobe Photoshop, Adobe Illustrator, Dreamweaver, mobile-first responsive design, Android & iOS Safari compatibility, cross-device testing, UI performance optimisation, AMP & AngularJS basics.

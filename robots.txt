@@ -1,0 +1,7 @@
+# Allow all crawlers, including AI/search assistants
+User-agent: *
+Allow: /
+Disallow: /.playwright-mcp/
+
+# Before launch: replace with the live domain
+Sitemap: https://www.example.com/sitemap.xml

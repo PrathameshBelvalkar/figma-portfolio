@@ -1,0 +1,3 @@
+# local browser-testing artifacts
+.playwright-mcp/
+.DS_Store

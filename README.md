@@ -30,7 +30,7 @@ python3 -m http.server 8080
 
 ## Before going live
 
-1. **Domain** — find & replace `https://figma-portfolio.pages.dev` with the real domain in `index.html`, `robots.txt` and `sitemap.xml` (canonical, hreflang, Open Graph, Twitter and JSON-LD all use absolute URLs, which social networks require).
+1. **Domain** — find & replace `https://jagruti-thakare.pages.dev` with the real domain in `index.html`, `robots.txt` and `sitemap.xml` (canonical, hreflang, Open Graph, Twitter and JSON-LD all use absolute URLs, which social networks require).
 2. **Résumé PDF** — replace `assets/docs/jagruti-thakare-resume.pdf` with the final version; the current copy still contains “[est. – verify before use]” notes.
 3. **Asset Management** — that Figma link currently opens an empty file; update or remove the card (and its JSON-LD entry).
 4. After deploying:

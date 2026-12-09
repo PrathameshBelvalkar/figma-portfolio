@@ -4,4 +4,4 @@ Allow: /
 Disallow: /.playwright-mcp/
 
 # Before launch: replace with the live domain
-Sitemap: https://figma-portfolio.pages.dev/sitemap.xml
+Sitemap: https://jagruti-thakare.pages.dev/sitemap.xml

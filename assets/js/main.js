@@ -140,7 +140,7 @@
   if (!reduceMotion && 'IntersectionObserver' in window) {
     // groups whose children cascade in one after another
     var staggerGroups = ['.stats', '.bento', '.skill-grid', '.footer__row'];
-    var singles = ['.hero__name', '.hero__foot', '.section-label', '.summary__statement', '.summary__text', '.marquee', '.job', '.comp-band', '.footer__headline'];
+    var singles = ['.hero__name', '.hero__foot', '.hero__ctas', '.about__statement', '.about__cols', '.more-work', '.section-label', '.summary__statement', '.summary__text', '.marquee', '.job', '.comp-band', '.footer__headline'];
 
     var targets = [];
     singles.forEach(function (sel) {
@@ -280,6 +280,8 @@
       card.addEventListener('pointerenter', function (e) {
         // jump to the pointer on first entry so the badge doesn't fly in from far away
         if (!badge.classList.contains('is-active')) { bx = e.clientX; by = e.clientY; }
+        // internal case-study cards read "Read →", external Figma cards "View ↗"
+        badge.firstChild.innerHTML = card.target === '_blank' ? 'View <i>↗</i>' : 'Read <i>→</i>';
         badge.classList.add('is-active');
       });
       card.addEventListener('pointerleave', function () { badge.classList.remove('is-active'); });

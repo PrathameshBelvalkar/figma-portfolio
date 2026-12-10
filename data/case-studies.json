@@ -1,0 +1,1017 @@
+{
+  "projects": [
+    {
+      "slug": "parinay",
+      "index": "01",
+      "title": "Parinay",
+      "type": "Matrimonial app · Mobile + admin web",
+      "summary": "A candidate mobile app for registration, profiles and matches, plus an admin web app to verify members and run matchmaking events.",
+      "lead": "Designing both sides of a community matrimony platform: a mobile app where candidates register, build a profile and find matches, and an admin web app where the organisers verify members and run Parichay events.",
+      "meta": [
+        {
+          "label": "Role",
+          "value": "UI/UX Designer"
+        },
+        {
+          "label": "Platform",
+          "value": "Mobile app + admin web"
+        },
+        {
+          "label": "Industry",
+          "value": "Matrimony & community events"
+        },
+        {
+          "label": "Tools",
+          "value": "Figma"
+        }
+      ],
+      "links": [
+        {
+          "label": "Admin web app in Figma",
+          "url": "https://www.figma.com/design/oNQ79VKYId2qHNsiavAT4V/Parinay-Matrimonial-App-Design?node-id=0-1&p=f&t=F46lqmj9cOqu1ZWv-0"
+        },
+        {
+          "label": "Candidate app in Figma",
+          "url": "https://www.figma.com/design/rJ42narlGCbjiraUrxBunn/Parinay-Candidate-App?node-id=0-1&p=f&t=Zs87vIdUzW4hGyMh-0"
+        }
+      ],
+      "hero": {
+        "caption": "Admin dashboard: user analytics, registration insights by gender and recent registrations",
+        "src": "assets/img/work/parinay/dashboard.jpg",
+        "alt": "Parinay admin dashboard with user totals, a bar chart of registrations by gender and a list of recent registrations"
+      },
+      "overview": {
+        "text": "Parinay is a matrimony platform built around community matchmaking events (Parichay Sammelan). Candidates use the mobile app to register, complete their story, browse matches and join events. Organisers use the admin web app to onboard aggregators, verify identities, publish events and send notifications.",
+        "stats": [
+          {
+            "value": "2",
+            "label": "Products: candidate app + admin web"
+          },
+          {
+            "value": "8",
+            "label": "Admin modules"
+          },
+          {
+            "value": "5",
+            "label": "Steps to a complete profile"
+          },
+          {
+            "value": "4",
+            "label": "Plans: Free, Bronze, Silver, Gold"
+          }
+        ],
+        "chips": [
+          "Registration & OTP",
+          "Profile builder",
+          "Best matches",
+          "Match compatibility",
+          "Events & passes",
+          "Subscriptions",
+          "Identity verification",
+          "Push notifications"
+        ]
+      },
+      "problem": {
+        "text": "Matrimony depends on trust and on events that happen offline. Candidates needed a simple way in; organisers needed to check every profile and run large events without spreadsheets.",
+        "cards": [
+          {
+            "who": "Candidates",
+            "need": "A profile that feels personal, not a form",
+            "pain": "Long registration forms push people away before they ever see a match."
+          },
+          {
+            "who": "Organisers",
+            "need": "Confidence that every profile is genuine",
+            "pain": "Selfies and Aadhaar/PAN documents had to be checked by hand, outside the system."
+          },
+          {
+            "who": "Event teams",
+            "need": "One place to run each Parichay event",
+            "pain": "Registrations, volunteers, payments and attendance were tracked in separate sheets."
+          }
+        ]
+      },
+      "goals": {
+        "text": "Four goals shaped both products, so the app stays warm and simple while the admin side stays fast and accurate.",
+        "items": [
+          "Split registration into short, friendly steps",
+          "Make verification a clear approve / reject decision",
+          "Run an event end to end from one admin module",
+          "Keep one visual language across app and admin"
+        ]
+      },
+      "role": {
+        "text": "I designed both products in Figma, from the screen inventory and flows to final UI and a shared component set.",
+        "items": [
+          {
+            "tag": "UX",
+            "title": "Flows for candidates & admins"
+          },
+          {
+            "tag": "UI",
+            "title": "Candidate mobile app"
+          },
+          {
+            "tag": "UI",
+            "title": "Admin web app"
+          },
+          {
+            "tag": "System",
+            "title": "Common components & states"
+          }
+        ]
+      },
+      "process": {
+        "text": "Each module went from a list of tasks to a flow, then to screens and every state a real user would hit.",
+        "steps": [
+          {
+            "title": "Map",
+            "detail": "List every task for candidates, aggregators and admins"
+          },
+          {
+            "title": "Flow",
+            "detail": "Registration, matching and event journeys"
+          },
+          {
+            "title": "Design",
+            "detail": "Mobile app first, then the admin web app"
+          },
+          {
+            "title": "States",
+            "detail": "Pending, approved, rejected, active, inactive"
+          },
+          {
+            "title": "Hand-off",
+            "detail": "Common components ready for development"
+          }
+        ]
+      },
+      "flow": {
+        "text": "The candidate journey, from first open to joining a matchmaking event.",
+        "steps": [
+          "Splash & login",
+          "Register (3 steps)",
+          "OTP verification",
+          "Complete your story",
+          "Best matches",
+          "Send interest",
+          "Choose a plan",
+          "Join an event"
+        ]
+      },
+      "wireframes": {
+        "title": "Candidate mobile app",
+        "text": "Registration is split into short steps with a progress indicator; the profile builder tells a story instead of asking for a CV. Matches, subscriptions and events use the same cards and buttons.",
+        "shots": [
+          {
+            "caption": "Registration: three steps, OTP, password and a success screen",
+            "src": "assets/img/work/parinay/app-registration.jpg",
+            "alt": "Row of Parinay app screens for registration steps, OTP verification and registration success",
+            "fit": "contain"
+          },
+          {
+            "caption": "Complete your profile and match compatibility",
+            "src": "assets/img/work/parinay/app-profile.jpg",
+            "alt": "Row of Parinay app screens for the profile builder and match compatibility",
+            "fit": "contain"
+          },
+          {
+            "caption": "Subscription plans, payment and confirmation",
+            "src": "assets/img/work/parinay/app-packages.jpg",
+            "alt": "Parinay app screens for subscription plans, card payment and subscription success",
+            "fit": "contain"
+          },
+          {
+            "caption": "Events, event details and attendee list",
+            "src": "assets/img/work/parinay/app-events.jpg",
+            "alt": "Parinay app screens listing Parichay events, event details and candidates attending",
+            "fit": "contain"
+          }
+        ]
+      },
+      "finalUi": {
+        "title": "Admin web app",
+        "text": "The admin app shares a single sidebar layout. Tables, tabs and status pills repeat across modules, so learning one screen teaches the rest.",
+        "shots": [
+          {
+            "caption": "Verification review: selfie and ID side by side with approve / reject",
+            "src": "assets/img/work/parinay/verification-review.jpg",
+            "alt": "Parinay admin screen comparing a selfie with an Aadhaar/PAN card, with approve and reject buttons"
+          },
+          {
+            "caption": "Candidate profile detail",
+            "src": "assets/img/work/parinay/profile-detail.jpg",
+            "alt": "Parinay admin view of a candidate profile with photos, contact, education and family details"
+          },
+          {
+            "caption": "Events module with upcoming, past and inactive events",
+            "src": "assets/img/work/parinay/events.jpg",
+            "alt": "Parinay admin events screen with a featured Parichay event and event cards"
+          },
+          {
+            "caption": "Event stats & reports: registrations, attendance and interest",
+            "src": "assets/img/work/parinay/reports.jpg",
+            "alt": "Parinay event report with paid/unpaid registrations, attendance and accepted/rejected interests"
+          },
+          {
+            "caption": "Aggregator onboarding table with row actions",
+            "src": "assets/img/work/parinay/aggregator.jpg",
+            "alt": "Parinay admin table of aggregators with city, state and registered candidates"
+          },
+          {
+            "caption": "Targeted push notifications by city, event or community",
+            "src": "assets/img/work/parinay/push-notification.jpg",
+            "alt": "Parinay admin form to send push notifications to a filtered audience"
+          }
+        ]
+      },
+      "designSystem": {
+        "title": "Design system",
+        "text": "A warm coral primary on clean white, with aqua and blush used only to separate boys and girls in data. Status pills and action icons live in one shared component set.",
+        "palette": [
+          {
+            "name": "Coral",
+            "hex": "#EE756C",
+            "use": "Primary actions, active nav"
+          },
+          {
+            "name": "Blush",
+            "hex": "#EC7A84",
+            "use": "Girls in charts & stats"
+          },
+          {
+            "name": "Aqua",
+            "hex": "#43C9DF",
+            "use": "Boys in charts, info pills"
+          },
+          {
+            "name": "Plum",
+            "hex": "#6D3E42",
+            "use": "Sidebar overlay, depth"
+          },
+          {
+            "name": "Ink",
+            "hex": "#212023",
+            "use": "Headings & body text"
+          }
+        ],
+        "shots": [
+          {
+            "caption": "Common components: status pills, buttons, inputs",
+            "src": "assets/img/work/parinay/components-1.jpg",
+            "alt": "Parinay component set with approved, pending and rejected pills, view buttons and file input",
+            "fit": "contain"
+          },
+          {
+            "caption": "Action icons, toggles and selects",
+            "src": "assets/img/work/parinay/components-2.jpg",
+            "alt": "Parinay component set with action icon groups, on/off toggles and a select",
+            "fit": "contain"
+          },
+          {
+            "caption": "Brand moment: Super Admin login",
+            "src": "assets/img/work/parinay/login.jpg",
+            "alt": "Parinay Super Admin login over a wedding photograph"
+          }
+        ]
+      },
+      "outcome": {
+        "text": "Both products are fully designed in Figma: around 70 candidate app screens and 30 admin screens, with every status covered. Verification became a single side-by-side decision, and an event can be run from creation to reports in one module.",
+        "stats": []
+      }
+    },
+    {
+      "slug": "ebusso",
+      "index": "02",
+      "title": "Ebusso Promotions",
+      "type": "ERP · Promotion management",
+      "summary": "Promotion management for the Ebusso ERP: create Buy X Get Y, bulk and multi-layer offers once and apply them across web, website, EPOS and sales.",
+      "lead": "Designing the promotion engine for Ebusso, a cloud ERP for food wholesalers: one place to build an offer, and a clear way for it to show up on every sales channel.",
+      "meta": [
+        {
+          "label": "Role",
+          "value": "UI/UX Designer"
+        },
+        {
+          "label": "Platform",
+          "value": "Web app, website & EPOS"
+        },
+        {
+          "label": "Industry",
+          "value": "Food wholesale & distribution"
+        },
+        {
+          "label": "Tools",
+          "value": "Figma"
+        }
+      ],
+      "links": [
+        {
+          "label": "Open in Figma",
+          "url": "https://www.figma.com/design/kqDVw6QiZQyw5GX9b5zMMB/Ebusso?node-id=0-1&p=f&t=wBCjPUKDVPi1eu8r-0"
+        },
+        {
+          "label": "Pitch deck in Figma",
+          "url": "https://www.figma.com/design/AEgKwQo6fBLRND2g0Qmlvj/Ebusso-Pitch-Deck-Presentation?node-id=0-1&p=f&t=59DSUBQIwAli1SLE-0"
+        },
+        {
+          "label": "Live site — ebusso.com",
+          "url": "https://ebusso.com/"
+        }
+      ],
+      "hero": {
+        "caption": "Promotions list: type, schedule, status and channel at a glance",
+        "src": "assets/img/work/ebusso/promotions-list.jpg",
+        "alt": "Ebusso promotions table showing promotion type, start and end date, status and sales channel"
+      },
+      "overview": {
+        "text": "Ebusso runs orders, picking, delivery and accounts for food wholesalers and Cash & Carry businesses. The promotions module lets the office team set up offers once and have them priced correctly wherever the customer buys: the web app, the customer website, EPOS, sales reps or tele-sales.",
+        "stats": [
+          {
+            "value": "5",
+            "label": "Promotion types"
+          },
+          {
+            "value": "5",
+            "label": "Sales channels"
+          },
+          {
+            "value": "4",
+            "label": "Surfaces: web app, website, EPOS, mobile"
+          },
+          {
+            "value": "1",
+            "label": "Place to create every offer"
+          }
+        ],
+        "chips": [
+          "Buy X Get Y Free",
+          "Buy X Get Y at Discount",
+          "Buy X at Discount",
+          "Multi-layer special offer",
+          "Total invoice discount",
+          "Slab configuration",
+          "Channel targeting",
+          "Offer visibility at checkout"
+        ]
+      },
+      "problem": {
+        "text": "Wholesale promotions are complex: mixed products, box vs. piece pricing, slabs and channel rules. The setup had to be powerful without becoming a spreadsheet, and the result had to be obvious to the buyer.",
+        "cards": [
+          {
+            "who": "Office team",
+            "need": "Build complex offers without mistakes",
+            "pain": "Every offer type has its own rules: buy and get products, quantities, units and price limits."
+          },
+          {
+            "who": "Customers",
+            "need": "See the deal before they pay",
+            "pain": "If an offer is not visible in the cart, customers miss it or call to ask why the price changed."
+          },
+          {
+            "who": "Counter & sales staff",
+            "need": "Apply offers at speed",
+            "pain": "EPOS and quick order screens are used under pressure, so free items and discounts must apply automatically."
+          }
+        ]
+      },
+      "goals": {
+        "text": "The module had to make complicated pricing feel like filling in one clear form.",
+        "items": [
+          "One form for every promotion type",
+          "Pick products in bulk with filters",
+          "Show offers clearly in cart and checkout",
+          "Apply offers the same way on every channel"
+        ]
+      },
+      "role": {
+        "text": "I designed the promotions module across all channels, from the admin set-up screens to how offers appear to customers and counter staff.",
+        "items": [
+          {
+            "tag": "UX",
+            "title": "Offer rules & scenarios"
+          },
+          {
+            "tag": "UI",
+            "title": "Admin set-up screens"
+          },
+          {
+            "tag": "UI",
+            "title": "Website, EPOS & quick order"
+          },
+          {
+            "tag": "System",
+            "title": "Hand-off with every scenario"
+          }
+        ]
+      },
+      "process": {
+        "text": "Each promotion type was worked through as real scenarios before any screen was finalised.",
+        "steps": [
+          {
+            "title": "Scenarios",
+            "detail": "Box only, piece only, both, slabs, multi-layer"
+          },
+          {
+            "title": "Set-up",
+            "detail": "One configurable form per type"
+          },
+          {
+            "title": "Channels",
+            "detail": "Web app, website, EPOS, sales rep, tele-sales"
+          },
+          {
+            "title": "Checkout",
+            "detail": "Offer visibility in cart and invoice"
+          },
+          {
+            "title": "Hand-off",
+            "detail": "Scenario frames for developers"
+          }
+        ]
+      },
+      "flow": {
+        "text": "From creating an offer in the back office to a customer seeing it applied.",
+        "steps": [
+          "Promotions list",
+          "Add new promotion",
+          "Choose type & channels",
+          "Configure buy / get",
+          "Add products",
+          "Publish",
+          "Shown on website",
+          "Applied at checkout"
+        ]
+      },
+      "wireframes": {
+        "title": "Setting up an offer",
+        "text": "The create form keeps the same structure for every promotion type: details, channels, type, then the buy and get product lists side by side.",
+        "shots": [
+          {
+            "caption": "Add new promotion: Buy X Get Y Free configuration",
+            "src": "assets/img/work/ebusso/add-promotion.jpg",
+            "alt": "Ebusso add promotion form with promotion details, channels, type cards and buy and get product lists"
+          },
+          {
+            "caption": "Buy X Get Y at discount with a product set value",
+            "src": "assets/img/work/ebusso/product-set-offer.jpg",
+            "alt": "Ebusso promotion form configured for buying a product set and getting a discount"
+          },
+          {
+            "caption": "Add buy products: searchable, filterable product picker",
+            "src": "assets/img/work/ebusso/add-products.jpg",
+            "alt": "Ebusso modal listing products with code, size, prices, margin and stock and checkboxes to select"
+          },
+          {
+            "caption": "Total invoice discount reflected in the invoice totals",
+            "src": "assets/img/work/ebusso/invoice-discount.jpg",
+            "alt": "Invoice totals table showing item total, VAT amount and invoice total"
+          }
+        ]
+      },
+      "finalUi": {
+        "title": "Offers on every channel",
+        "text": "Once published, an offer appears where the customer buys: as a badge on the product, a banner in the cart and a line on the invoice.",
+        "shots": [
+          {
+            "caption": "Website checkout: available promotions to apply",
+            "src": "assets/img/work/ebusso/available-promotions.jpg",
+            "alt": "Ebusso website checkout with a promotions modal listing Buy 3 Get 2 offers"
+          },
+          {
+            "caption": "Product page with the active offer",
+            "src": "assets/img/work/ebusso/product-details.jpg",
+            "alt": "Ebusso product page for crisps with a Buy 3 Get 2 offer banner and product information"
+          },
+          {
+            "caption": "Cart with free and discounted items marked",
+            "src": "assets/img/work/ebusso/place-order.jpg",
+            "alt": "Ebusso website cart showing items with free and discounted labels and an order summary"
+          },
+          {
+            "caption": "EPOS: offers applied automatically at the counter",
+            "src": "assets/img/work/ebusso/epos.jpg",
+            "alt": "Ebusso EPOS screen with line items marked free or discounted and a grand total"
+          },
+          {
+            "caption": "Quick order for high-volume sales",
+            "src": "assets/img/work/ebusso/quick-order.jpg",
+            "alt": "Ebusso quick order table with product codes, quantities, VAT and totals"
+          }
+        ]
+      },
+      "designSystem": {
+        "title": "Design system",
+        "text": "The module follows Ebusso's existing ERP language: a dark navy header, white working surfaces and a coral-red brand accent, with amber reserved for scheduled offers and warnings.",
+        "palette": [
+          {
+            "name": "Navy",
+            "hex": "#1C252E",
+            "use": "App header & primary text"
+          },
+          {
+            "name": "Ebusso red",
+            "hex": "#DD6E74",
+            "use": "Brand, add & highlight actions"
+          },
+          {
+            "name": "Salmon",
+            "hex": "#E2837E",
+            "use": "Offer banners & table headers"
+          },
+          {
+            "name": "Amber",
+            "hex": "#DA931B",
+            "use": "Scheduled & warning states"
+          },
+          {
+            "name": "Ink",
+            "hex": "#0B0C0C",
+            "use": "Body text"
+          }
+        ],
+        "shots": []
+      },
+      "outcome": {
+        "text": "Every promotion type and channel is designed as a set of real scenarios, so developers can build and test each rule directly from the Figma file. The same pattern (badge, cart banner, invoice line) makes an offer visible wherever a customer buys.",
+        "stats": []
+      }
+    },
+    {
+      "slug": "everest-cash-and-carry",
+      "index": "03",
+      "title": "Everest Cash & Carry",
+      "type": "E-commerce website · Grocery",
+      "summary": "Homepage directions for an online grocery and Cash & Carry store: categories, offers and best sellers designed to sell fast.",
+      "lead": "Exploring how an online grocery and Cash & Carry store should greet its shoppers, across six homepage directions with different balances of offers, categories and brand.",
+      "meta": [
+        {
+          "label": "Role",
+          "value": "UI/UX Designer"
+        },
+        {
+          "label": "Platform",
+          "value": "Responsive website"
+        },
+        {
+          "label": "Industry",
+          "value": "Grocery & wholesale retail"
+        },
+        {
+          "label": "Tools",
+          "value": "Figma"
+        }
+      ],
+      "links": [
+        {
+          "label": "Open in Figma",
+          "url": "https://www.figma.com/design/IwmDSwWrPXQJHd9GAzgZUl/Everest-Cash-and-carry?node-id=0-1&p=f&t=giySrhz8UQLMwNMj-0"
+        }
+      ],
+      "hero": {
+        "caption": "Home page design 6: category shortcuts, best sellers and a deal of the day",
+        "src": "assets/img/work/everest/home-6-hero.jpg",
+        "alt": "Everest homepage with a dark teal hero, category icons and best selling products"
+      },
+      "overview": {
+        "text": "Everest sells groceries online to households and trade buyers. The homepage has to do several jobs at once: show what is on offer this week, let regulars jump straight to a category, and make a big catalogue feel easy to browse.",
+        "stats": [
+          {
+            "value": "6",
+            "label": "Homepage directions"
+          },
+          {
+            "value": "1",
+            "label": "Shared product card"
+          },
+          {
+            "value": "3",
+            "label": "Entry points: search, categories, offers"
+          },
+          {
+            "value": "100%",
+            "label": "Desktop-first, responsive layout"
+          }
+        ],
+        "chips": [
+          "Category mega menu",
+          "Search with categories",
+          "Hero offers",
+          "Best sellers",
+          "Deal of the day",
+          "Fresh deals",
+          "Delivery promise",
+          "Brand strip"
+        ]
+      },
+      "problem": {
+        "text": "Grocery shoppers arrive with very different intent. Some want a specific product, some want the week's deals, some browse by aisle. One page has to serve all three.",
+        "cards": [
+          {
+            "who": "Regular shoppers",
+            "need": "Get to the usual items fast",
+            "pain": "A homepage full of banners slows down people who already know what they want."
+          },
+          {
+            "who": "Deal hunters",
+            "need": "See this week's offers first",
+            "pain": "Offers buried below the fold are missed, and so are multi-buy deals."
+          },
+          {
+            "who": "Trade buyers",
+            "need": "Shop by category and bulk",
+            "pain": "Cash & Carry buyers think in aisles and case sizes, not in lifestyle imagery."
+          }
+        ]
+      },
+      "goals": {
+        "text": "Each direction was judged against the same four goals.",
+        "items": [
+          "Search and categories always one click away",
+          "Offers visible above the fold",
+          "A product card that works for single and bulk buys",
+          "A brand that feels fresh but trustworthy"
+        ]
+      },
+      "role": {
+        "text": "I explored and designed the homepage directions, from layout and content hierarchy to visual style and the shared components.",
+        "items": [
+          {
+            "tag": "UX",
+            "title": "Content hierarchy"
+          },
+          {
+            "tag": "UI",
+            "title": "Six visual directions"
+          },
+          {
+            "tag": "UI",
+            "title": "Product card & sections"
+          },
+          {
+            "tag": "Build",
+            "title": "Responsive-ready layout"
+          }
+        ]
+      },
+      "process": {
+        "text": "Instead of polishing one idea, I tested the structure in several directions and compared them side by side.",
+        "steps": [
+          {
+            "title": "Audit",
+            "detail": "What a grocery homepage must answer"
+          },
+          {
+            "title": "Structure",
+            "detail": "Search, categories, offers, best sellers"
+          },
+          {
+            "title": "Directions",
+            "detail": "Six homepage variations"
+          },
+          {
+            "title": "Compare",
+            "detail": "Offer visibility vs. browsing ease"
+          },
+          {
+            "title": "Refine",
+            "detail": "Shared card, header and footer"
+          }
+        ]
+      },
+      "flow": {
+        "text": "The main shopping path the homepage is built around.",
+        "steps": [
+          "Land on homepage",
+          "Search or pick a category",
+          "See offers & best sellers",
+          "Product details",
+          "Add to cart",
+          "Checkout"
+        ]
+      },
+      "wireframes": {
+        "title": "Homepage directions",
+        "text": "The directions range from a fresh, lifestyle-led layout (1 and 2) to offer-heavy, trade-style pages (3 and 5) and a calmer, brand-led version (6).",
+        "shots": [
+          {
+            "caption": "Direction 1: lifestyle hero with a category sidebar",
+            "src": "assets/img/work/everest/home-1-hero.jpg",
+            "alt": "Everest homepage direction 1 with a teal header, category list and grocery hero"
+          },
+          {
+            "caption": "Direction 2: lighter header, focus on this week's favourites",
+            "src": "assets/img/work/everest/home-2-hero.jpg",
+            "alt": "Everest homepage direction 2 with search bar header and favourites grid"
+          },
+          {
+            "caption": "Direction 3: offer-led, bold multi-buy banners",
+            "src": "assets/img/work/everest/home-3-hero.jpg",
+            "alt": "Everest homepage direction 3 with a Coca-Cola multi-buy offer and best deals grid"
+          },
+          {
+            "caption": "Direction 5: category chips and featured products",
+            "src": "assets/img/work/everest/home-5-hero.jpg",
+            "alt": "Everest homepage direction 5 with category chips, feature banners and product cards"
+          }
+        ]
+      },
+      "finalUi": {
+        "title": "Chosen direction",
+        "text": "Direction 6 combines the strengths of the others: category shortcuts up front, best sellers with filter tabs and a clear deal of the day, in a calm teal brand.",
+        "shots": [
+          {
+            "caption": "Direction 6: hero offer, category shortcuts and best sellers",
+            "src": "assets/img/work/everest/home-6-hero.jpg",
+            "alt": "Everest homepage direction 6 with teal hero offer, category icons and best selling products"
+          }
+        ]
+      },
+      "designSystem": {
+        "title": "Design system",
+        "text": "Deep teal for trust, a warm amber for offers and a strong red reserved for price-led promotions.",
+        "palette": [
+          {
+            "name": "Deep teal",
+            "hex": "#05545C",
+            "use": "Header, hero & brand"
+          },
+          {
+            "name": "Teal",
+            "hex": "#03A29C",
+            "use": "Buttons & highlights"
+          },
+          {
+            "name": "Amber",
+            "hex": "#EFAE50",
+            "use": "Offers & badges"
+          },
+          {
+            "name": "Promo red",
+            "hex": "#D8241C",
+            "use": "Price-led promotions"
+          },
+          {
+            "name": "Ink",
+            "hex": "#212121",
+            "use": "Text & footer"
+          }
+        ],
+        "shots": []
+      },
+      "outcome": {
+        "text": "Six directions are ready to compare side by side, with a recommended direction that keeps search and categories one click away and offers above the fold.",
+        "stats": []
+      }
+    },
+    {
+      "slug": "nbc-supplier-portal",
+      "index": "04",
+      "title": "NBC Supplier Portal",
+      "type": "B2B portal · Admin, supplier & member",
+      "summary": "A buying-group platform with three portals: admin, supplier and member, covering onboarding, agreements, invoices, turnover and rebates.",
+      "lead": "Designing a buying-group platform where an admin team, suppliers and member businesses each get their own portal, with onboarding, trading agreements, invoices, turnover and rebates in one system.",
+      "meta": [
+        {
+          "label": "Role",
+          "value": "UI/UX Designer"
+        },
+        {
+          "label": "Platform",
+          "value": "Responsive web portals"
+        },
+        {
+          "label": "Industry",
+          "value": "Wholesale buying group"
+        },
+        {
+          "label": "Tools",
+          "value": "Figma"
+        }
+      ],
+      "links": [
+        {
+          "label": "Open in Figma",
+          "url": "https://www.figma.com/design/7EAv04VZP4sj8Qcg1TOY00/NBC-Design?node-id=0-1&p=f&t=mmIQuwbXi8s1BNTE-0"
+        }
+      ],
+      "hero": {
+        "caption": "Supplier management: status, agreement state and row actions",
+        "src": "assets/img/work/nbc/supplier-list.jpg",
+        "alt": "NBC supplier management table with supplier details, active/inactive status and agreement status"
+      },
+      "overview": {
+        "text": "NBC connects suppliers with member businesses. The admin team onboards both sides, records supplier trading agreements, checks invoices and tracks turnover so that rebates can be calculated and paid. Suppliers and members each log in to see their own numbers.",
+        "stats": [
+          {
+            "value": "3",
+            "label": "Portals: admin, supplier, member"
+          },
+          {
+            "value": "11",
+            "label": "Admin modules"
+          },
+          {
+            "value": "5",
+            "label": "Steps in member onboarding"
+          },
+          {
+            "value": "12",
+            "label": "Months of turnover per member"
+          }
+        ],
+        "chips": [
+          "Employee management",
+          "Supplier management",
+          "Trading agreements",
+          "Member onboarding",
+          "Supplier invoices",
+          "Terms & rebates",
+          "Turnover & ledger",
+          "Communication & banners"
+        ]
+      },
+      "problem": {
+        "text": "Money flows through this system: turnover, rebates and invoices. Three audiences need different views of the same data, and every number has to be easy to trace.",
+        "cards": [
+          {
+            "who": "Admin team",
+            "need": "Onboard and manage both sides",
+            "pain": "Supplier agreements and member details were long documents and forms handled by email."
+          },
+          {
+            "who": "Suppliers",
+            "need": "See members, invoices and agreements",
+            "pain": "Suppliers had no single view of their pending invoices or agreement status."
+          },
+          {
+            "who": "Members",
+            "need": "Track turnover and rebates",
+            "pain": "Members could not see what they had bought or what rebate they were due."
+          }
+        ]
+      },
+      "goals": {
+        "text": "Four goals kept three portals consistent and the financial data trustworthy.",
+        "items": [
+          "One layout and navigation for all three portals",
+          "Long forms broken into clear steps",
+          "Statuses that show what needs action",
+          "Turnover and rebate data easy to filter"
+        ]
+      },
+      "role": {
+        "text": "I designed all three portals in Figma, including the long admin forms, every confirmation and status, and the dashboards.",
+        "items": [
+          {
+            "tag": "UX",
+            "title": "Roles, modules & flows"
+          },
+          {
+            "tag": "UI",
+            "title": "Admin portal"
+          },
+          {
+            "tag": "UI",
+            "title": "Supplier & member portals"
+          },
+          {
+            "tag": "System",
+            "title": "Tables, forms & dialogs"
+          }
+        ]
+      },
+      "process": {
+        "text": "I started from who needs which data, then designed the admin side first because it creates everything the other portals show.",
+        "steps": [
+          {
+            "title": "Roles",
+            "detail": "Admin, supplier and member permissions"
+          },
+          {
+            "title": "Admin",
+            "detail": "Onboarding, agreements, invoices, rebates"
+          },
+          {
+            "title": "Portals",
+            "detail": "Supplier and member views of the same data"
+          },
+          {
+            "title": "States",
+            "detail": "Confirmations, rejections, empty states"
+          },
+          {
+            "title": "Hand-off",
+            "detail": "Every module and dialog in one file"
+          }
+        ]
+      },
+      "flow": {
+        "text": "Member onboarding, from invitation to an active account.",
+        "steps": [
+          "Invite member",
+          "Company information",
+          "Contact information",
+          "Trading details",
+          "Bank details",
+          "References",
+          "Admin review",
+          "Member active"
+        ]
+      },
+      "wireframes": {
+        "title": "Onboarding & agreements",
+        "text": "Long forms are split into steps with a vertical progress list, and the supplier trading agreement is laid out like the document it replaces.",
+        "shots": [
+          {
+            "caption": "Member onboarding step 1: company information",
+            "src": "assets/img/work/nbc/onboarding-step-1.jpg",
+            "alt": "NBC member onboarding with a five-step progress list and company information form"
+          },
+          {
+            "caption": "Step 3: trading details with regions and categories",
+            "src": "assets/img/work/nbc/onboarding-step-3.jpg",
+            "alt": "NBC member onboarding step three with trading region checkboxes and business detail fields"
+          },
+          {
+            "caption": "Supplier trading agreement, laid out like the document",
+            "src": "assets/img/work/nbc/agreement-details.jpg",
+            "alt": "NBC supplier trading agreement with contacts, minimum order, payment terms and supply channels"
+          }
+        ]
+      },
+      "finalUi": {
+        "title": "Final UI",
+        "text": "Tables share the same search, filters, status pills and pagination; dashboards give suppliers and members their numbers at a glance.",
+        "shots": [
+          {
+            "caption": "Member terms rebate with invoice and payout status",
+            "src": "assets/img/work/nbc/terms-rebate.jpg",
+            "alt": "NBC member terms rebate table with rebate amounts and invoice status pills"
+          },
+          {
+            "caption": "Supplier dashboard: quarterly data and top members",
+            "src": "assets/img/work/nbc/supplier-dashboard.jpg",
+            "alt": "NBC supplier dashboard with quarterly totals, top member purchases and a turnover chart"
+          },
+          {
+            "caption": "Member portal: monthly turnover by supplier",
+            "src": "assets/img/work/nbc/member-dashboard.jpg",
+            "alt": "NBC member portal turnover bar chart filtered by supplier and year"
+          },
+          {
+            "caption": "Turnover data by member, month and quarter",
+            "src": "assets/img/work/nbc/turnover.jpg",
+            "alt": "NBC turnover table by member with monthly and quarterly columns"
+          },
+          {
+            "caption": "Communication: broadcast details with attachments",
+            "src": "assets/img/work/nbc/communication.jpg",
+            "alt": "NBC communication screen showing a broadcast message with attachments"
+          },
+          {
+            "caption": "Banner management for the member portal",
+            "src": "assets/img/work/nbc/banner-management.jpg",
+            "alt": "NBC banner management with three promotional banners and validity dates"
+          }
+        ]
+      },
+      "designSystem": {
+        "title": "Design system",
+        "text": "A calm white workspace with a cyan brand colour for navigation and actions, and violet reserved for charts so data always stands out.",
+        "palette": [
+          {
+            "name": "Cyan",
+            "hex": "#2BB6CB",
+            "use": "Brand, buttons, active nav"
+          },
+          {
+            "name": "Violet",
+            "hex": "#5C3DFB",
+            "use": "Charts & data"
+          },
+          {
+            "name": "Navy",
+            "hex": "#194A9E",
+            "use": "Links & secondary data"
+          },
+          {
+            "name": "Teal grey",
+            "hex": "#3C9BA5",
+            "use": "Table headers"
+          },
+          {
+            "name": "Ink",
+            "hex": "#222528",
+            "use": "Text"
+          }
+        ],
+        "shots": []
+      },
+      "outcome": {
+        "text": "All three portals and their 11 admin modules are designed with every confirmation, rejection and status, so the whole system can be built from one Figma file.",
+        "stats": []
+      }
+    }
+  ]
+}

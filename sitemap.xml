@@ -4,12 +4,36 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jagruti-thakare.pages.dev/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://jagruti-thakare.pages.dev/assets/img/og-image.png</image:loc>
-      <image:title>Jagruti Thakare — Senior Front-End Web Designer &amp; UI Developer</image:title>
+      <image:title>Jagruti Thakare — Senior UI/UX Designer &amp; Front-End Developer</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://jagruti-thakare.pages.dev/case-study.html?p=parinay</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jagruti-thakare.pages.dev/case-study.html?p=ebusso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jagruti-thakare.pages.dev/case-study.html?p=everest-cash-and-carry</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jagruti-thakare.pages.dev/case-study.html?p=nbc-supplier-portal</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
